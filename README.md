@@ -58,12 +58,13 @@ Full Adder
 
 📂 Repository Structure
 
-Maincraft-Technologies-VLSI-Task-1 
+Maincraft-Technologies-VLSI-Task-1/
 │
-├── screenshots │ 
-├── logic_gates.png │
-├── half_adder.png │ 
-└── full_adder.png │
+├── screenshots/
+│   ├── logic_gates.png
+│   ├── half_adder.png
+│   └── full_adder.png
+│
 └── README.md
 
 🎯 Conclusion
