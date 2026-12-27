@@ -66,7 +66,7 @@ Maincraft-Technologies-VLSI-Task-1/
                                    
   │   ├── logic_gates.png
                                     
-  |   ├── half_adder.png
+  │   ├── half_adder.png
                                      
   │   └── full_adder.png
                                        
