@@ -1,12 +1,12 @@
 # VLSI-Designing-Internship-Task-1
 
-Maincraft Technologies – VLSI Designing Internship (Task 1)
+Maincrafts Technology – VLSI Designing Internship (Task 1)
 
 Status: ✅ Task 1 Completed
 
 📌 Overview
 
-This repository contains my completed work for Task 1 of the VLSI Designing Internship at Maincraft Technologies.
+This repository contains my completed work for Task 1 of the VLSI Designing Internship at Maincrafts Technology.
 
 The main objective of this task was to build a strong foundation in Digital Electronics and VLSI Design Fundamentals by understanding the basic concepts of VLSI and its step-by-step design flow.
 
@@ -58,7 +58,7 @@ Full Adder
 
 📂 Repository Structure
 
-Maincraft-Technologies-VLSI-Task-1/
+Maincrafts-Technology-VLSI-Task-1/
                                 
   │
                                    
@@ -76,11 +76,11 @@ Maincraft-Technologies-VLSI-Task-1/
 
 🎯 Conclusion
 
-Successfully completed Task 1 of the VLSI Designing Internship at Maincraft Technologies.
+Successfully completed Task 1 of the VLSI Designing Internship at Maincrafts Technology.
 
 This task helped me strengthen my understanding of digital logic gates, combinational circuits, and VLSI design fundamentals through practical implementation and simulation using Logisim.
 
-Thank you to Maincraft Technologies for this internship Looking forward to learning and implementing more advanced VLSI concepts in the upcoming tasks!
+Thank you to Maincrafts Technology for this internship Looking forward to learning and implementing more advanced VLSI concepts in the upcoming tasks!
 
 AUTHOR: SARAVANAKUMAR S
 
