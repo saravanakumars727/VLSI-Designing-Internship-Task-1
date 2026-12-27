@@ -1,4 +1,5 @@
 # VLSI-Designing-Internship-Task-1
+
 Maincraft Technologies – VLSI Designing Internship (Task 1)
 
 Status: ✅ Task 1 Completed
@@ -26,26 +27,35 @@ Full Adder
 All circuit simulation screenshots and related documentation are organized in this GitHub repository.
 
 🛠️ Tools Used
+
 Logisim: Used for designing, simulating, and verifying digital logic circuits.
 GitHub: Used for version control, project organization, and documentation.
+
 📚 What I Learned
+
 VLSI Design Fundamentals: Understood the basic concepts and importance of Very Large Scale Integration (VLSI).
 VLSI Design Flow: Learned the different stages of chip design, including Specification, RTL Design, Simulation, Synthesis, Physical Design (PnR), and Fabrication.
 Logic Gates: Designed and verified AND, OR, NOT, NAND, NOR, and XOR gates using truth tables.
 Combinational Circuits: Implemented and tested Half Adder and Full Adder circuits using basic logic gates.
 Logisim: Gained practical experience in digital circuit design and simulation.
 GitHub: Learned to organize project files and maintain technical documentation.
+
 ✅ Circuits Implemented
+
 1. Implementation of Logic Gates
+
 AND Gate
 OR Gate
 NOT Gate
 NAND Gate
 NOR Gate
 XOR Gate
-2. Implementation of Combinational Circuits
+
+3. Implementation of Combinational Circuits
+
 Half Adder
 Full Adder
+
 📂 Repository Structure
 text
 Maincraft-Technologies-VLSI-Task-1/
