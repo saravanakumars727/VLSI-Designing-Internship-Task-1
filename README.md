@@ -59,13 +59,13 @@ Full Adder
 📂 Repository Structure
 
 Maincraft-Technologies-VLSI-Task-1/
-│
-├── screenshots/
-│   ├── logic_gates.png
-│   ├── half_adder.png
-│   └── full_adder.png
-│
-└── README.md
+                                  │
+                                   ├── screenshots/
+                                    │   ├── logic_gates.png
+                                     │   ├── half_adder.png
+                                      │   └── full_adder.png
+                                       │
+                                        └── README.md
 
 🎯 Conclusion
 
@@ -73,7 +73,7 @@ Successfully completed Task 1 of the VLSI Designing Internship at Maincraft Tech
 
 This task helped me strengthen my understanding of digital logic gates, combinational circuits, and VLSI design fundamentals through practical implementation and simulation using Logisim.
 
-Looking forward to learning and implementing more advanced VLSI concepts in the upcoming tasks!
+Thank you to Maincraft Technologies for this internship Looking forward to learning and implementing more advanced VLSI concepts in the upcoming tasks!
 
 AUTHOR: SARAVANAKUMAR S
 
