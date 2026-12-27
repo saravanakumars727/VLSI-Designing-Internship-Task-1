@@ -60,19 +60,19 @@ Full Adder
 
 Maincraft-Technologies-VLSI-Task-1/
                                 
-                                 │
+  │
                                    
-                                   ├── screenshots/
+  ├── screenshots/
                                    
-                                    │   ├── logic_gates.png
+  │   ├── logic_gates.png
                                     
-                                     │   ├── half_adder.png
+  ├── half_adder.png
                                      
-                                      │   └── full_adder.png
+  │   └── full_adder.png
                                        
-                                       │
+  │
                                         
-                                        └── README.md
+  └── README.md
 
 🎯 Conclusion
 
